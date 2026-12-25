@@ -1,16 +1,28 @@
-## Hi there 👋
+# Good morning, I'm WildRocket28 🎲
 
-<!--
-**WildRocket28/WildRocket28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Thinking in code. DevOps engineer.
 
-Here are some ideas to get you started:
+I'm a DevOps engineer. Creating with code. Writing from Fukuoka.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+
+- Perl, Ruby, TypeScript & Node.js, SQL & PostgreSQL, C & Linux
+
+## Curious about
+
+- self-hosting
+- CSS
+- distributed systems
+
+## Spoken languages
+
+- Learning English & Dutch
+
+## About me
+
+- 🔭 Currently building a local-first app
+- 🌱 Learning Polish and Mandarin
+- 🎯 Interested in self-hosting and CSS
+- 📍 Based in Fukuoka
+
+_Always happy to talk shop._
